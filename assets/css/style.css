@@ -1,0 +1,200 @@
+/* ===== RESET DASAR ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #04b05a, #f8fafc);
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: rgb(238, 255, 0);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* ===== TEXT & HOVER EFFECT ===== */
+p {
+    transition: 0.3s;
+}
+
+p:hover {
+    transform: translateX(6px);
+    color: #2f11f3ab;
+}
+
+/* ===== ICON ===== */
+.fa-solid {
+  margin-right: 8px;
+  color: #4b00fb;
+}
+
+/* ===== CARD CONTAINER ===== */
+.card {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #8af30b;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 6px solid #0ba7e0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== JUDUL ===== */
+h1, h2, h3 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ===== FOTO ===== */
+img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+/* ===== PARAGRAF ===== */
+p {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+
+/* ===== LIST ===== */
+ol, ul {
+  margin-left: 25px;
+  margin-bottom: 15px;
+}
+
+/* ===== SKILL BAR ===== */
+.skill {
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.skill span {
+  display: block;
+  padding: 5px;
+  background: #4CAF50;
+  color: white;
+  font-size: 14px;
+}
+
+/* ===== JADWAL ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
+
+td:hover {
+    background-color: #f1f5f9;
+}
+
+tr:hover td {
+    background-color: #eef2ff;
+}
+
+/* ===== HIGHLIGHT NAMA PIKET ===== */
+.highlight {
+  background: yellow;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+/* ===== LINK ===== */
+a {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MOTTO BERGERAK ===== */
+.motto {
+    width: 100%;
+    overflow: hidden;
+    background: #eef2ff;
+    padding: 10px 0;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.motto span {
+    display: inline-block;
+    white-space: nowrap;
+    animation: jalan 8s linear infinite;
+    font-weight: bold;
+    color: #4a6cf7;
+}
+
+@keyframes jalan {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* ===== SKILL ===== */
+.skill-bar {
+    background: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    height: 20px;
+}
+
+.skill-fill {
+    height: 14px;
+    width: 0;
+    background: linear-gradient(to right, #4a6cf7, #6ee7b7);
+    transition: width 1s ease;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  background: #fff;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #4CAF50;
+  color: white;
+}
